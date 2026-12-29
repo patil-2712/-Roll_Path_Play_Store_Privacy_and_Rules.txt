@@ -1,0 +1,259 @@
+ROLL PATH: BALL SLIDE PUZZLE
+GOOGLE PLAY STORE PRIVACY POLICY, GAME RULES & PUBLISHING NOTES
+Version: 1.0
+Last updated: 29 December 2026
+
+IMPORTANT
+This is a starter template for the developer. Replace every [PLACEHOLDER] before publishing. The privacy policy must accurately describe the exact SDKs, permissions, advertising setup, and data practices in the final Android build. Do not publish statements that are not true of your app. This template is not legal advice.
+
+============================================================
+PART A — PRIVACY POLICY
+============================================================
+
+Privacy Policy for Roll Path: Ball Slide Puzzle
+
+Developer: [DEVELOPER / COMPANY NAME]
+Contact email: [SUPPORT EMAIL]
+App name: Roll Path: Ball Slide Puzzle
+Package name: [ANDROID PACKAGE NAME]
+Effective date: 29 December 2026
+
+1. INTRODUCTION
+
+This Privacy Policy explains how [DEVELOPER / COMPANY NAME] ("we", "our", or "us") handles information when you use Roll Path: Ball Slide Puzzle ("the App").
+
+The App is a casual puzzle game. Core gameplay is designed to work offline. Some optional services, such as advertising, may require an internet connection.
+
+2. INFORMATION STORED ON YOUR DEVICE
+
+The App stores gameplay information locally on your device so that your progress can be saved. Depending on the features you use, this may include:
+- Current level and unlocked levels.
+- Stars and best move counts.
+- In-game coin and hint balances.
+- Current game board and game settings.
+- Selected ball skin and daily reward status.
+
+This information is stored using local device storage (for example, localStorage or another local storage mechanism). It is used to operate the game and restore your progress. It is not sent to our own game servers unless a future version clearly adds such a service.
+
+Uninstalling the App or clearing its app data may delete locally stored progress.
+
+3. ADVERTISING AND THIRD-PARTY SERVICES
+
+The App may display Google AdMob advertisements, including banner, interstitial, and user-initiated rewarded advertisements.
+
+If AdMob is included and enabled in the published build, Google and its advertising partners may process information such as:
+- Advertising ID or other device identifiers, where permitted.
+- IP address and approximate location derived from it.
+- App interaction, ad impression, and diagnostic information.
+- Information used for fraud prevention, frequency capping, and advertising measurement.
+
+The exact information collected depends on the AdMob SDK version, Google services, your device settings, your region, and the consent choices presented to you.
+
+Google's privacy information:
+https://policies.google.com/privacy
+
+Google AdMob information:
+https://support.google.com/admob/
+
+Do not state that the App collects no data if the AdMob SDK or another third-party SDK collects or shares data. Review the Google Play Data safety form against the actual SDK behavior and the current Google Play requirements before release.
+
+4. REWARDED ADVERTISEMENTS
+
+Rewarded ads are optional. You choose whether to watch an ad in exchange for an in-game reward, such as a hint or coins. A reward is granted only when the advertising provider confirms successful completion according to its reward callback. Closing or failing to complete an ad does not earn the reward.
+
+In-game coins, hints, stars, and skins have no cash value and cannot be withdrawn or exchanged for real money.
+
+5. INTERNET CONNECTION
+
+Core puzzle gameplay, level generation, and locally saved progress are designed to work offline. An internet connection may be required for advertisements or other third-party services. If ads are unavailable or the device is offline, ad-dependent features should show an appropriate unavailable message or offer the in-game coin alternative where provided.
+
+6. CHILDREN'S PRIVACY
+
+The App is not intended to knowingly collect personal information directly from children. The developer must select the correct target age groups and audience settings in Google Play Console.
+
+If the App is directed to children or may include children in its target audience, additional legal and Google Play Families requirements may apply. The developer must configure AdMob child-directed treatment, age-related settings, consent, and ad serving appropriately. Do not use this template as a substitute for those requirements.
+
+7. DATA SECURITY AND RETENTION
+
+Gameplay data stored locally remains on the user's device and can generally be removed by clearing the App's storage or uninstalling the App.
+
+Information processed by Google AdMob is handled under Google's applicable policies and retention practices. We do not control Google's independent data retention practices.
+
+We take reasonable steps to avoid collecting information that is not needed to operate the App. No method of electronic storage or transmission is completely secure.
+
+8. PERMISSIONS
+
+The App should request only permissions that are necessary for its functionality. If the final build does not need a permission, do not request it.
+
+If the final build adds permissions or SDKs beyond those described here, update this Privacy Policy and the Google Play Data safety disclosures before release.
+
+9. YOUR CHOICES
+
+You can:
+- Play the core game offline.
+- Decline optional rewarded advertisements.
+- Use device settings to reset or limit the advertising identifier, where available.
+- Uninstall the App to stop using it and remove locally stored app data from the device.
+
+Depending on your location, you may have additional privacy rights. To submit a privacy question or request, contact us using the email below.
+
+10. THIRD-PARTY LINKS AND SERVICES
+
+The App may use Google AdMob. Third-party services operate under their own privacy policies and terms. We are not responsible for the privacy practices of third-party websites or services.
+
+11. CHANGES TO THIS POLICY
+
+We may update this Privacy Policy when the App's features, SDKs, legal requirements, or data practices change. The latest version should be made available at the public Privacy Policy URL listed in the Google Play Store listing.
+
+12. CONTACT
+
+Developer: [DEVELOPER / COMPANY NAME]
+Email: [SUPPORT EMAIL]
+Website (optional): [WEBSITE]
+
+============================================================
+PART B — GAME RULES & TERMS OF USE
+============================================================
+
+Roll Path: Ball Slide Puzzle — Game Rules
+
+1. HOW TO PLAY
+
+- Move a movable wooden tile one space into an adjacent empty space by swiping or tapping as supported by the game.
+- Connect the launcher to the goal hole using compatible pipe connections.
+- Fixed metal tiles and the launcher/goal positions cannot be moved.
+- When a valid path is completed, the ball rolls along the connected path.
+- Collect stars by routing the ball through their positions.
+- Complete levels to earn stars and in-game coins.
+
+2. LEVELS AND PROGRESS
+
+- The game contains 2,000 numbered levels arranged in 100 packs of 20.
+- Levels are generated deterministically from their level number so that a level layout remains consistent.
+- Some levels are designated Boss Levels and may offer additional in-game coin rewards.
+- Every 100th level may award a chest reward.
+- Players can replay completed levels to improve their star score.
+- Level progress is saved on the device. Removing app data or uninstalling the App may erase progress.
+
+3. HINTS, UNDO, REDO, RESTART AND SKIP
+
+- Hints provide guidance toward a valid solution.
+- Undo and redo change the current sequence of tile moves.
+- Restart returns the board to its initial level arrangement.
+- If the skip feature is available, skipping a level may award no stars for that level. The level can be replayed.
+- Ad-based rewards are granted only after the ad provider confirms successful completion.
+- If an ad is unavailable, the game may offer an in-game coin alternative.
+
+4. IN-GAME CURRENCY AND ITEMS
+
+- Coins, hints, stars, chests, and ball skins are virtual game items.
+- They have no real-world monetary value.
+- They cannot be sold, transferred, redeemed, or withdrawn for cash.
+- The Ball Shop may offer cosmetic skins, including steel, gold, ruby, emerald, football, planet, fire, and rainbow designs.
+- Virtual items and balances may be reset if local app data is deleted, unless a future account-based backup feature is introduced.
+
+5. DAILY GIFTS AND LUCKY SPIN
+
+- Daily gifts and free spins are limited by the rules shown in the game.
+- Availability may depend on the device's date and local saved data.
+- The game may limit certain optional rewards per day.
+- Do not use multiple devices or manipulate device settings to exploit rewards.
+
+6. FAIR USE
+
+You agree not to:
+- Modify, reverse engineer, or interfere with the App except where applicable law permits.
+- Use cheats, exploits, automation, or modified builds to manipulate scores or rewards.
+- Interfere with advertisements or attempt to generate invalid ad interactions.
+- Use the App for unlawful purposes.
+
+7. DISCLAIMER
+
+The App is provided on an "as is" and "as available" basis to the extent permitted by law. We do not guarantee uninterrupted operation, error-free performance, or permanent availability of locally stored progress. Nothing in these terms limits rights that cannot legally be excluded.
+
+8. CHANGES
+
+We may update the game, levels, rewards, features, or these rules. Material changes should be reflected in the in-game information or updated store documentation.
+
+9. CONTACT
+
+For support, privacy questions, or feedback:
+[SUPPORT EMAIL]
+
+============================================================
+PART C — GOOGLE PLAY RELEASE CHECKLIST
+============================================================
+
+Before uploading the Android App Bundle (AAB), complete these checks:
+
+APP ID AND STORE DETAILS
+[ ] Use a valid, permanent Android application ID, for example: com.company.rollpath
+[ ] Ensure the package name in Capacitor, Android Gradle configuration, and Play Console is identical.
+[ ] Set the final app name, icon, screenshots, feature graphic, and store description.
+[ ] Confirm the developer name and support contact details.
+
+PRIVACY POLICY
+[ ] Replace [DEVELOPER / COMPANY NAME].
+[ ] Replace [SUPPORT EMAIL] with a monitored email address.
+[ ] Replace [ANDROID PACKAGE NAME].
+[ ] Host the completed Privacy Policy at a stable, publicly accessible HTTPS URL.
+[ ] Add that URL in the Play Console App content / Privacy Policy section.
+[ ] Make the policy match the exact SDKs and behavior in the release build.
+[ ] Update the policy whenever data collection or third-party SDKs change.
+
+ADS AND DATA SAFETY
+[ ] Declare that the App contains ads in Play Console.
+[ ] Complete the Data safety form accurately for the final build, including AdMob and every other SDK.
+[ ] Check the current Google Play and Google AdMob consent requirements for each region where the App is distributed.
+[ ] Implement a consent flow where required before requesting ads.
+[ ] Use test ad unit IDs during development and testing.
+[ ] Replace test IDs with the correct production ad unit IDs only for release.
+[ ] Verify banner ads do not cover gameplay controls.
+[ ] Verify interstitials do not interrupt gameplay or appear unexpectedly.
+[ ] Verify rewarded ads grant rewards only after confirmed completion.
+[ ] Never click your own live ads or ask testers to click ads.
+
+TARGET AUDIENCE AND CONTENT
+[ ] Select the correct target age group and audience in Play Console.
+[ ] Complete the content rating questionnaire honestly.
+[ ] If children are in the target audience, follow applicable Families policies and configure advertising appropriately.
+[ ] Ensure store screenshots and descriptions accurately represent the game.
+
+APP QUALITY
+[ ] Test offline gameplay.
+[ ] Test save, restore, reset, and corrupted-save recovery.
+[ ] Test all 2,000 generated level solutions using the automated test script.
+[ ] Test on a small phone and a tablet.
+[ ] Test Android back, pause, resume, and app lifecycle behavior.
+[ ] Check for crashes, broken buttons, layout overflow, and console errors.
+[ ] Confirm the app requests only necessary Android permissions.
+[ ] Build and test a signed release AAB.
+
+PLAY CONSOLE
+[ ] Complete developer account verification.
+[ ] Complete app access instructions if any restricted content or login exists. If no login is required, state that.
+[ ] Complete the required declarations and policy forms.
+[ ] Follow the testing track and rollout requirements shown for your specific developer account.
+[ ] Review the current Play Console warnings before submitting for review.
+
+============================================================
+PART D — IMPORTANT DEVELOPER NOTES
+============================================================
+
+1. This game is designed for offline-first play, but AdMob is an online third-party advertising service. Do not describe the entire app as requiring no internet if live ads are enabled.
+
+2. The privacy policy, Play Console Data safety form, AdMob configuration, Android permissions, and actual SDK behavior must all agree. The policy text alone does not make the app compliant.
+
+3. If you remove AdMob completely from the final build, remove the AdMob-specific disclosures only after verifying that no advertising SDK or related data collection remains.
+
+4. If you add crash reporting, analytics, cloud saves, login, social features, or other SDKs later, reassess this policy and the Data safety form.
+
+5. A public Privacy Policy URL is normally required for the Play Store listing. A TXT file stored only on your computer is not a public policy URL. Publish the final policy on a website or another stable public HTTPS page that users can open.
+
+6. Review the latest official requirements before release:
+Google Play policies: https://play.google.com/about/developer-content-policy/
+Google Play Console Help: https://support.google.com/googleplay/android-developer/
+Google AdMob Help: https://support.google.com/admob/
+Google Privacy Policy: https://policies.google.com/privacy
+
+END OF DOCUMENT
