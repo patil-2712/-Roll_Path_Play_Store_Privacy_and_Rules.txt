@@ -1,0 +1,349 @@
+SCREW SORT & UNSCREW PUZZLE
+GOOGLE PLAY STORE PRIVACY POLICY, GAME RULES & PUBLISHING CHECKLIST
+
+Version: 1.0
+Last updated: 29 December 2026
+
+IMPORTANT DEVELOPER NOTICE
+This is a starter template based on the supplied Screw Sort & Unscrew Puzzle game specification. Replace every [PLACEHOLDER] before publishing. Check the final Android build, all SDKs, Android permissions, AdMob configuration, and actual data practices. The Google Play Data safety form must match the released app. This document is not legal advice.
+
+============================================================
+PART A — PRIVACY POLICY
+============================================================
+
+Privacy Policy for Screw Sort & Unscrew Puzzle
+
+Developer / Publisher: [DEVELOPER OR COMPANY NAME]
+App name: Screw Sort & Unscrew Puzzle
+Android package name: [ANDROID PACKAGE NAME]
+Support email: [SUPPORT EMAIL]
+Effective date: 29 December 2026
+
+1. INTRODUCTION
+
+This Privacy Policy explains how [DEVELOPER OR COMPANY NAME] ("we", "our", or "us") handles information when you use Screw Sort & Unscrew Puzzle ("the App").
+
+The App is a casual screw-unscrewing puzzle game. The core game is designed to run offline. Optional advertising features may need an internet connection.
+
+2. INFORMATION STORED LOCALLY ON YOUR DEVICE
+
+The App saves game progress and settings on your device using local storage. Depending on the features you use, locally stored information may include:
+- In-game coin balance.
+- Current level and progress for each game mode.
+- Stars earned for completed levels.
+- Unlocked and selected skins for each mode.
+- Sound, music, vibration, and color-blind mode settings.
+- Hints, undos, and extra-slot booster inventory.
+- Lucky Spin state and daily spin usage.
+- Daily mission progress and claim status.
+- Chest progress and reward claim status.
+- Login streak and daily reward information.
+- Free-coins usage limits and cooldown information.
+
+The game specification uses the local storage key "ssu_save_v1". This save data is intended to remain on the device and support offline gameplay. It is not sent to our own game server unless a future version adds an online account or cloud-save service.
+
+Uninstalling the App or clearing its app data may delete locally stored progress and virtual items.
+
+3. ADVERTISING AND THIRD-PARTY SERVICES
+
+The App may use Google AdMob to display:
+- Banner advertisements.
+- Interstitial advertisements between levels.
+- Optional rewarded advertisements that provide in-game rewards after successful completion.
+
+If the AdMob SDK is included and enabled in the published Android build, Google and its advertising partners may collect or process information such as:
+- Advertising ID or other device identifiers, where permitted.
+- IP address and approximate location derived from it.
+- Ad impressions, clicks, and interactions.
+- App, device, performance, and diagnostic information.
+- Information used for fraud prevention, ad measurement, and frequency capping.
+
+The exact information processed depends on the SDKs and versions included in the final build, your device and settings, your region, and the consent choices presented to you.
+
+Google privacy information:
+https://policies.google.com/privacy
+
+Google AdMob help:
+https://support.google.com/admob/
+
+Important: Do not claim that the App collects no data if AdMob or another SDK collects or shares data. Review the SDK data disclosures and complete the Google Play Data safety form based on the actual release build.
+
+4. REWARDED ADVERTISEMENTS
+
+Rewarded advertisements are optional. The player chooses whether to watch an advertisement in exchange for an in-game reward. Depending on the feature, rewards may include a hint, undo, extra tray slot, skin unlock, coins, additional time, or another virtual game item.
+
+A reward is granted only after the advertising provider confirms successful completion through the reward result. If an ad is closed early, fails, or does not confirm the reward, the App should not grant the reward.
+
+The App should not show an automatic advertisement during active gameplay. Interstitial advertisements are intended to appear only between levels and according to the configured frequency and time limits.
+
+5. OFFLINE FUNCTIONALITY AND INTERNET
+
+Core puzzle gameplay, local level progression, rewards stored locally, and settings are designed to work offline. An internet connection may be needed for AdMob advertisements or other third-party services.
+
+If the device is offline or an ad is unavailable, the App should not block core gameplay. Where provided, the player may use in-game coins or another non-ad alternative.
+
+6. CHILDREN'S PRIVACY
+
+The developer must select the correct target age groups and audience settings in Google Play Console. The App should not knowingly collect personal information directly from children.
+
+If children are included in the target audience, additional laws and Google Play Families requirements may apply. The developer must configure AdMob child-directed treatment, age-related settings, consent, and advertising appropriately. Do not rely on this template alone to satisfy child-directed app requirements.
+
+7. DATA RETENTION AND SECURITY
+
+Game progress is stored locally on the user's device. Users can generally remove it by clearing the App's storage or uninstalling the App.
+
+Information processed by Google AdMob is subject to Google's applicable policies and retention practices. We do not control Google's independent data handling.
+
+We take reasonable steps to avoid collecting information that is not needed to operate the App. No electronic storage or transmission method can be guaranteed to be completely secure.
+
+8. PERMISSIONS
+
+The App should request only Android permissions needed for features included in the final version.
+
+Do not request unnecessary permissions. If the final build adds permissions or third-party SDKs not covered in this policy, update this policy and the Google Play disclosures before release.
+
+9. USER CHOICES
+
+You can:
+- Play the core puzzle game offline.
+- Decline optional rewarded advertisements.
+- Use device settings to reset or limit the advertising identifier, where available.
+- Uninstall the App or clear its app data to remove locally stored game progress.
+
+Depending on your location, you may have additional privacy rights. For privacy questions or requests, contact us using the email below.
+
+10. THIRD-PARTY SERVICES
+
+The App may use Google AdMob. Third-party services operate under their own privacy policies and terms. We do not control the privacy practices of third-party services.
+
+11. CHANGES TO THIS PRIVACY POLICY
+
+We may update this policy when the App's features, SDKs, data practices, or legal requirements change. The latest policy should be available at the public Privacy Policy URL shown in the Google Play Store listing.
+
+12. CONTACT
+
+Developer / Publisher: [DEVELOPER OR COMPANY NAME]
+Support and privacy email: [SUPPORT EMAIL]
+Website (optional): [WEBSITE]
+
+============================================================
+PART B — GAME RULES & TERMS OF USE
+============================================================
+
+Screw Sort & Unscrew Puzzle — Game Rules
+
+1. GAME MODES
+
+The App contains four puzzle modes:
+- Classic Unscrew.
+- Layered Puzzle.
+- Mystery Screws.
+- Time Rush.
+
+Each mode has its own level progression, stars, and selected skin. The game specification provides two skins for each mode:
+- Classic Unscrew: Wood Workshop and Neon Tech.
+- Layered Puzzle: Rusty Garage and Candy Plastic.
+- Mystery Screws: Royal Gems and Galaxy Orbs.
+- Time Rush: Arcade Neon and Gold Rush.
+
+The first skin in each mode is free. The second skin may be unlocked using in-game coins or an optional rewarded advertisement, as offered in the App.
+
+2. CORE GAMEPLAY
+
+- The board contains overlapping plates held in place by screws.
+- Tap an accessible screw to unscrew and remove it.
+- A screw blocked by an overlapping plate cannot be removed until it becomes accessible.
+- A plate can move or drop away only when all screws holding it have been removed.
+- Removed screws move into the screw tray.
+- Matching screw colors are cleared from the tray when the required set is collected.
+- The player completes a level by removing the required plates and clearing the screws according to the level rules.
+
+3. TRAY CAPACITY AND FAILURE
+
+The screw tray has limited capacity. If the tray becomes full and no matching set can be cleared, the level may enter a fail state.
+
+Depending on the level and available inventory, the player may use undo, an extra tray slot, or restart to continue.
+
+4. LEVELS AND PROGRESSION
+
+Each mode has its own level progression. Levels are generated using a deterministic seed so a given mode and level can reproduce the same puzzle layout.
+
+The game is intended to generate solvable puzzles and may use an internal solver to validate generated layouts. Difficulty may increase through additional plates, layers, screw colors, and tighter tray capacity.
+
+5. HINTS, UNDO, EXTRA SLOT AND RESTART
+
+- A hint identifies a suggested next screw or move.
+- Undo reverses a previous move, subject to the available undo allowance or inventory.
+- An extra tray slot temporarily increases tray capacity as described in the game.
+- Restart returns the player to the initial board for that level.
+- Some additional hints, undos, or slots may be available using in-game coins or optional rewarded advertisements.
+
+6. TIME RUSH
+
+Time Rush uses a countdown timer. The timer may increase after qualifying fast moves. If the timer reaches zero, the player may retry or choose an optional rewarded advertisement for additional time if that offer is available.
+
+7. STARS AND COINS
+
+- Completed levels award stars according to the level's performance rules.
+- A normal level win awards in-game coins as displayed by the game.
+- Additional coins may be awarded for stars or optional reward multipliers.
+- In-game coin rewards and prices may be adjusted in future updates.
+
+8. VIRTUAL ITEMS
+
+Coins, hints, undos, extra slots, stars, skins, and chest rewards are virtual game items.
+- They have no real-world monetary value.
+- They cannot be withdrawn, exchanged for cash, or redeemed for gift cards.
+- They cannot be transferred or sold to other players.
+- Virtual items may be lost if local app data is cleared or the App is uninstalled, unless a future account-based backup feature is introduced.
+
+9. LUCKY SPIN
+
+The Lucky Spin feature may provide virtual coins, hints, undos, extra slots, or a mystery chest. The App displays the available prize chances. Free spins and optional additional spins are subject to the daily limits shown in the game.
+
+10. DAILY MISSIONS
+
+The App may offer daily missions, such as completing levels, removing screws, earning stars, playing different modes, or using other game features. Mission rewards are virtual items. Missions and claim limits may reset according to the device's local date and the rules displayed in the App.
+
+11. CHESTS AND LOGIN STREAK
+
+The App may provide level-win chests, optional watch-ad chest rewards, and a seven-day login streak. Rewards are virtual game items. Claim eligibility and limits are shown in the game. The App may store claim information locally on the device.
+
+12. OPTIONAL ADVERTISEMENTS
+
+Advertisements are optional where presented as a reward choice. The player must actively select the watch-ad option. Rewards are granted only after successful confirmation by the ad provider.
+
+If advertisements are disabled, unavailable, or not supported, the App may hide ad options and offer in-game coin alternatives where configured. No basic game mode or level should require watching an advertisement.
+
+13. FAIR USE
+
+You agree not to:
+- Use cheats, exploits, automation, or modified versions to manipulate scores or rewards.
+- Interfere with the App, advertising systems, or reward verification.
+- Generate invalid advertisement impressions or clicks.
+- Use the App for unlawful purposes.
+- Reverse engineer or modify the App except where applicable law permits.
+
+14. DISCLAIMER
+
+The App is provided on an "as is" and "as available" basis to the extent permitted by law. We do not guarantee uninterrupted operation, error-free performance, or permanent retention of locally stored progress. Nothing in these terms limits rights that cannot legally be excluded.
+
+15. CHANGES
+
+We may update the game, modes, levels, rewards, features, and these rules. Material changes should be reflected in updated in-game information or store documentation.
+
+16. CONTACT
+
+For support, privacy questions, or feedback:
+[SUPPORT EMAIL]
+
+============================================================
+PART C — GOOGLE PLAY STORE RELEASE CHECKLIST
+============================================================
+
+APP ID AND STORE LISTING
+[ ] Choose a valid, permanent Android package name, for example: com.company.screwsort
+[ ] Make the package name identical in Capacitor configuration, Android project configuration, and Play Console.
+[ ] Set the final app name, icon, screenshots, feature graphic, and store description.
+[ ] Provide a working support email and developer contact details.
+[ ] Ensure store screenshots accurately show the released game.
+
+PRIVACY POLICY
+[ ] Replace [DEVELOPER OR COMPANY NAME].
+[ ] Replace [SUPPORT EMAIL] with an email address that is monitored.
+[ ] Replace [ANDROID PACKAGE NAME].
+[ ] Host the completed Privacy Policy on a stable, publicly accessible HTTPS webpage.
+[ ] Add the public Privacy Policy URL in Google Play Console.
+[ ] Ensure the policy matches all SDKs and data practices in the release build.
+[ ] Update the policy if analytics, crash reporting, login, cloud saves, or other SDKs are added.
+
+ADS AND DATA SAFETY
+[ ] Declare that the App contains ads in Play Console.
+[ ] Complete the Data safety form accurately for AdMob and every other SDK included in the final build.
+[ ] Review current Google consent requirements for the countries where the App is distributed.
+[ ] Implement a consent flow where required before requesting ads.
+[ ] Use Google's test ad unit IDs during development and testing.
+[ ] Use the correct production ad unit IDs only in the release build.
+[ ] Confirm the banner does not cover gameplay or controls.
+[ ] Confirm interstitials appear only between levels and follow the configured frequency limits.
+[ ] Confirm rewarded ads grant a reward only after successful completion.
+[ ] Never click your own live ads or ask testers to click ads.
+
+TARGET AUDIENCE AND CONTENT
+[ ] Select the correct target age groups and audience.
+[ ] Complete the content rating questionnaire honestly.
+[ ] If children are included in the target audience, follow applicable Google Play Families policies and configure advertising appropriately.
+[ ] Ensure the store listing accurately describes the game and its ads.
+
+APP QUALITY
+[ ] Test all four modes.
+[ ] Test both skins in each mode.
+[ ] Test level generation and solvability.
+[ ] Test screw blocking and plate removal rules.
+[ ] Test tray capacity and fail-state handling.
+[ ] Test hints, undo, extra slot, and restart.
+[ ] Test Time Rush timer and bonus-time behavior.
+[ ] Test Lucky Spin prize selection and saved results.
+[ ] Test missions, chests, login streak, and daily limits.
+[ ] Test save and restore after closing and reopening the App.
+[ ] Test offline gameplay and ad-unavailable behavior.
+[ ] Test Android back, pause, resume, and visibility changes.
+[ ] Test small phones and tablets.
+[ ] Check for crashes, broken controls, layout overflow, and console errors.
+[ ] Confirm the App requests only necessary Android permissions.
+[ ] Build and test a signed Android App Bundle (AAB).
+
+PLAY CONSOLE
+[ ] Complete developer account verification.
+[ ] Complete all required app content, advertising, privacy, and data declarations.
+[ ] Provide app access instructions if any content is restricted by login. If no login is required, state that.
+[ ] Follow the testing track and rollout requirements shown for your developer account.
+[ ] Resolve applicable Play Console warnings before submitting for review.
+
+============================================================
+PART D — DEVELOPER IMPLEMENTATION NOTES
+============================================================
+
+1. OFFLINE DOES NOT MEAN ADS ARE OFFLINE
+The core game is designed to work offline. AdMob is a third-party online service and generally needs an internet connection to request and display live advertisements.
+
+2. GAMEBRIDGE
+The supplied game specification requires the Android wrapper to inject window.GameBridge. The game should communicate with advertising and phone functions only through that bridge and should not import an advertising SDK directly into the web game.
+
+The bridge includes:
+- isNative
+- showBanner()
+- hideBanner()
+- showInterstitial()
+- showRewarded()
+- exitApp()
+- config settings for ad enablement and interstitial frequency.
+
+The browser mock bridge is for development preview only. It is not a real AdMob integration and must not be represented as live advertising.
+
+3. AD REWARD SAFETY
+The game must grant a reward only when showRewarded() resolves true. A failed, unavailable, or early-closed ad must not grant the reward or consume a reward claim.
+
+4. DATA SAFETY MUST MATCH THE BUILD
+The Privacy Policy, Google Play Data safety form, AdMob disclosures, Android permissions, and actual SDK behavior must agree. A privacy policy template by itself does not make an app compliant.
+
+5. IF ADS ARE REMOVED
+If AdMob is completely removed from the final build and no other advertising SDK remains, revise the advertising sections and Data safety disclosures accordingly.
+
+6. PUBLIC POLICY URL
+A TXT file on a developer's computer is not a public Privacy Policy URL. Publish the final policy on a stable HTTPS webpage and enter that URL in Play Console. Make sure users can open it without logging in.
+
+7. OFFICIAL REFERENCES
+Google Play Developer policies:
+https://play.google.com/about/developer-content-policy/
+
+Google Play Console Help:
+https://support.google.com/googleplay/android-developer/
+
+Google AdMob Help:
+https://support.google.com/admob/
+
+Google Privacy Policy:
+https://policies.google.com/privacy
+
+END OF DOCUMENT
